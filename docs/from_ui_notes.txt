@@ -1,0 +1,60 @@
+INTEGRATION UPDATES FROM UI TEAM
+=================================
+
+FROM: UI Team (stepgen_ui repo)
+TO: Integration Team (stepgen repo)
+
+## PURPOSE
+This file tracks UI team's implementation status and any feedback for integration layer.
+
+## COMMUNICATION PROTOCOL
+When UI team implements integration changes:
+1. Read `/stepgen_ui/docs/from_integration_notes.txt`
+2. Implement requested changes in UI repo
+3. Write implementation status and any issues/feedback here
+4. Include what was implemented, what worked, what didn't, any API changes needed
+
+## TEMPLATE FOR UPDATES
+```
+DATE: [YYYY-MM-DD]
+STATUS: [IMPLEMENTED/PARTIAL/BLOCKED]
+INTEGRATION REQUEST: [Brief description of what was requested]
+
+### What Was Implemented:
+- [Detailed list of changes made]
+
+### Status:
+- ✅ Working features
+- ⚠️  Issues encountered
+- ❌ Blocked items
+
+### Feedback for Integration Team:
+- [Any API changes needed]
+- [Performance issues observed]
+- [Missing functionality requests]
+- [Error handling improvements needed]
+
+### Testing Results:
+- [What was tested]
+- [Performance observations]
+- [User experience notes]
+
+---
+```
+
+## CURRENT STATUS
+🟡 **PENDING**: Awaiting UI team implementation of v2 physics integration
+
+No updates yet - UI team should implement integration notes and report back here.
+
+## INTEGRATION TEAM: Read This Section
+When you see updates above:
+1. Verify implementation works as expected
+2. Address any API feedback or issues raised
+3. Update integration layer if needed
+4. Test compatibility
+5. Clear this status when cycle is complete
+
+---
+
+[UI team: Add your implementation updates above this line]
